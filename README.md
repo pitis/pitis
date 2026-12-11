@@ -9,10 +9,6 @@
 - [Perch](https://github.com/pitis/perch) - a Mac workspace in the notch: tasks, notes, focus timers and calendar events, with an MCP server for AI clients;
 - [SiteBlocker](https://siteblocker.app) - website blocker for Chrome and Firefox, with schedules, focus mode and insights;
 
-##### CO-FOUNDED
-
-- [Caselib](https://www.caselib.ro) - court case monitoring for Romanian lawyers: all 243 courts synced daily, alerts on every change by email and push;
-
 ##### AI AGENT SKILLS
 
 - [`ux-review-toolkit`](https://github.com/pitis/ux-review-toolkit) - Claude Code plugin: five specialist agents audit a screen, route or PR in parallel and merge into one ranked UX report;
